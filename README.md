@@ -10,8 +10,6 @@ An interactive platform for real-time conversations with STRCAT, a lively and cu
 
 ## 预览
 
-以下截图取自 1440×900 窗口，未做裁剪，只压缩了尺寸。
-
 **开场 · 终端启动**
 
 ![开场动画](docs/screenshots/opening.jpg)
