@@ -8,6 +8,48 @@ An interactive platform for real-time conversations with STRCAT, a lively and cu
 
 ---
 
+## 预览
+
+以下截图取自 1440×900 窗口，未做裁剪，只压缩了尺寸。
+
+**开场 · 终端启动**
+
+![开场动画](docs/screenshots/opening.jpg)
+
+16 秒终端启动动画，播完停在 logo 并浮出「点击任意位置开始」，点击任意处进入主页。
+
+**主页 · 吉祥物本体**
+
+![主页](docs/screenshots/home.jpg)
+
+Three.js 三渲二渲染，可拖拽旋转、滚轮缩放，点击本体呼出对话，答案写在外围字符环上；左右两栏分别是学院新闻与科研动态，悬浮单卡有磁吸效果。
+
+**面板一 · 介绍**
+
+![介绍面板](docs/screenshots/panel-intro.jpg)
+
+大字标题块加三色条纹，讲 STRcat 这个名字从 `strcat()` 来的缘由与设计理念。
+
+**面板二 · 衍生**
+
+![衍生面板](docs/screenshots/panel-merch.jpg)
+
+票根、条幅、明信片、鼠标样式四组文创，逐组滚动浏览，每组都写了配色与排版上的考虑。
+
+**面板三 · 定制**
+
+![定制面板](docs/screenshots/panel-customize.jpg)
+
+左右两栏实时改形态：颜色比例、耳朵配色、表情、外围字符、内容物形状与头饰，改动直接作用在同一个 3D 对象上，刷新即还原。
+
+**面板四 · 锁屏**
+
+![锁屏面板](docs/screenshots/panel-player.jpg)
+
+唱片播放器，本地歌单导入、点选、拖拽排序、可拖动进度条，曲名与进度同步到顶栏迷你播放器。
+
+---
+
 ## 运行
 
 页面用了 ES module、`fetch` 与 GLB 模型，`file://` 直接双击打不开，必须起一个本地服务：
@@ -69,6 +111,7 @@ lib/                # three.js r160 / OrbitControls / GLTFLoader、gsap 3.12.5�
 models/             # 头饰模型（Blender 导出）：stool.glb、keyboard.glb
 icon/               # favicon、唱片卡面
 opening/            # 开场视频
+docs/screenshots/   # README 里那几张预览图（1440×900 截屏，转 JPEG 压缩）
 worker/             # 可选：Cloudflare Worker 代理，把 API Key 挪到服务端
 ```
 
