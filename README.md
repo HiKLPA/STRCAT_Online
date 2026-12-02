@@ -2,9 +2,7 @@
 
 An interactive platform for real-time conversations with STRCAT, a lively and customizable mascot inspired by the `strcat()` function of C.
 
-一个支持高度定制的吉祥物网站：Three.js渲染的三渲二小猫STRCAT悬浮在页面中央，绕它一圈是字符环；点击本体即可与它对话，回答会写在那圈字符上。点击底部弹窗按钮会弹出四个面板，分别承载形象介绍、衍生文创介绍、定制菜单与锁屏音乐播放器。
-
-在线预览：<https://hiklpa.github.io/STRCAT_Online/>（启用 GitHub Pages 后生效，见文末）
+一个支持高度定制的吉祥物网站：Three.js渲染的三渲二小猫STRCAT悬浮在页面中央，绕它一圈是字符环；点击本体即可与它对话，回答会写在那圈字符上。点击底部弹窗按钮会弹出面板轮播页面，分别展示形象介绍、衍生文创介绍、定制菜单与锁屏音乐播放器。
 
 ---
 
@@ -20,31 +18,36 @@ An interactive platform for real-time conversations with STRCAT, a lively and cu
 
 ![主页](docs/screenshots/home.jpg)
 
-Three.js 三渲二渲染，可拖拽旋转、滚轮缩放，点击本体呼出对话，答案写在外围字符环上；左右两栏分别是学院新闻与科研动态，悬浮单卡有磁吸效果。
+
+Three.js 三渲二渲染，可拖拽旋转、滚轮缩放，点击本体呼出 AI 对话框，支持询问学院相关动态、活动，回答将展现在外围字符环上；左右两栏分别是学院新闻与科研动态，悬浮单卡有磁吸效果。
 
 **面板一 · 介绍**
 
 ![介绍面板](docs/screenshots/panel-intro.jpg)
 
-大字标题块加三色条纹，讲 STRcat 这个名字从 `strcat()` 来的缘由与设计理念。
+
+形象介绍，说明 STRcat 这个名字从 `strcat()` 变更来的设计理念。
 
 **面板二 · 衍生**
 
 ![衍生面板](docs/screenshots/panel-merch.jpg)
 
-票根、条幅、明信片、鼠标样式四组文创，逐组滚动浏览，每组都写了配色与排版上的考虑。
+
+票根、条幅、明信片等文创介绍，附以形态、配色上的设计思路。
 
 **面板三 · 定制**
 
 ![定制面板](docs/screenshots/panel-customize.jpg)
 
-左右两栏实时改形态：颜色比例、耳朵配色、表情、外围字符、内容物形状与头饰，改动直接作用在同一个 3D 对象上，刷新即还原。
+
+自定义吉祥物外观，左右两栏实时改动颜色搭配、表情、默认外围字符、吉祥物身体与头饰。
 
 **面板四 · 锁屏**
 
 ![锁屏面板](docs/screenshots/panel-player.jpg)
 
-唱片播放器，本地歌单导入、点选、拖拽排序、可拖动进度条，曲名与进度同步到顶栏迷你播放器。
+
+唱片播放器，支持导入本地歌单并在动态背景下播放。
 
 ---
 
@@ -178,7 +181,7 @@ node tools/fetch-sse.mjs
 
 ## 版权
 
-站点内容、吉祥物形象与衍生设计归作者所有，代码仅供学习参考，未经许可请勿商用或二次发布形象素材。
+站点内容（除中山大学软件工程学院相关资讯）、吉祥物形象与衍生设计归作者所有，代码仅供学习参考，未经许可请勿商用或二次发布形象素材。
 
 ## 启用 GitHub Pages
 
